@@ -15,7 +15,7 @@ SRC_URI += " \
     file://updatehub.service \
 "
 
-SRCREV = "2e3b322f086c234966ecf44ab4198610eac9909f"
+SRCREV = "7aad0b2d070c08079eb1efd010b0aef1507b2c65"
 CARGO_SRC_DIR = "updatehub"
 
 inherit systemd update-rc.d pkgconfig cargo cargo-update-recipe-crates
