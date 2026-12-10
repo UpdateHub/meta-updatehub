@@ -15,7 +15,7 @@ SRC_URI += " \
     file://updatehub.service \
 "
 
-SRCREV = "24866bbfd27228ea83396adc8a563d93d53ea47c"
+SRCREV = "7aad0b2d070c08079eb1efd010b0aef1507b2c65"
 S = "${WORKDIR}/git"
 CARGO_SRC_DIR = "updatehub"
 
